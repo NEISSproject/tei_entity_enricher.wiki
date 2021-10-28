@@ -19,7 +19,7 @@ At this Point it is possible to start NTEE by changing to the project folder and
 - Explanation: The Error occurs trying to install the package *python-Levenshtein* due to its dependency on an installed C++ compiler.
 - Solution: Use `conda install python-Levenshtein` instead.
 
-**ModuleNotFoundError: No module named 'cairo'**
+**ModuleNotFoundError: No module named 'cairo'.**
 - Explanation: tba
 - Solution: Use `conda install pycairo` instead.
 ### Mac
