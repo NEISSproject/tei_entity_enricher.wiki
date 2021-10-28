@@ -6,10 +6,6 @@
 3. If you skipped the previous optional steps, open a terminal with Python 3.8, Pip and Git installed.
 4. Update the package *setuptools*: `pip install -U setuptools`.
 5. Create a project folder anywhere in your file system and get to this folder in your terminal.
-6. Get NTEE and the incorporated NER Trainer:
-```
-git clone https://github.com/NEISSproject/tei_entity_enricher.git
-git clone https://github.com/NEISSproject/tf2_neiss_nlp.git
-``` In the project folder there should be two subfolders now.
+6. Get NTEE and the incorporated NER Trainer: `git clone https://github.com/NEISSproject/tei_entity_enricher.git && git clone https://github.com/NEISSproject/tf2_neiss_nlp.git`. In the project folder there should be two subfolders now.
 #### Errors
 ### Mac
