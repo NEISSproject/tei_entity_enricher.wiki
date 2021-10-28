@@ -1,4 +1,3 @@
-## Introduction
 *Digital Scholarly Editions* in the humanities are the result of critical edition processes, in which analog documents are transcribed into a digital form using markup languages. An essential part of these processes is recognizing entities in already digitized texts.
 
 NTEE is a software developed in the [NEISS project](https://www.neiss.uni-rostock.de). It is intended to support this step by automatically finding specific entities in texts using neural networks. NTEE makes it possible to automatically enrich text data in XML-TEI format with entity elements. 
