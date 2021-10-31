@@ -15,11 +15,11 @@
 
 At this Point it is possible to start NTEE by changing to the project folder and typing: `ntee-start`. Four warning messages concerning CUDA and missing GPU support can be ignored in the starting process. Finally the user interface is accessible from a browser, which should open automatically.
 #### Troubleshooting
-**Microsoft Visual C++ 14.0 or greater is required.**
+Error in terminal: **Microsoft Visual C++ 14.0 or greater is required.**
 - Explanation: The Error occurs trying to install the pip package *python-Levenshtein* due to it' s dependency on an installed C++ compiler.
 - Solution: Use `conda install python-Levenshtein` instead.
 
-**ModuleNotFoundError: No module named 'cairo'.**
+Error in terminal: **ModuleNotFoundError: No module named 'cairo'.**
 - Explanation: *tba*
 - Solution: Use `conda install pycairo` instead.
 ### Mac
