@@ -7,7 +7,7 @@
 * [user interface][gui]
 
 [home]: https://github.com/NEISSproject/tei_entity_enricher/wiki/home
-[reqs]: https://github.com/NEISSproject/tei_entity_enricher/wiki/reqs
+[reqs]: https://github.com/NEISSproject/tei_entity_enricher/wiki/system-requirements
 [installation-linux]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-linux
 [installation-windows]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-windows
 [installation-mac]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-mac
