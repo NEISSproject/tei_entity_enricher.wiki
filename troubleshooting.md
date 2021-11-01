@@ -1,10 +1,6 @@
-## NER Trainer
-
 For this troubleshoot section, we assume a correctly installed NTEE. If you have trouble in the installing process, see the appropriate installation section for your operating system ([linux](https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-linux), [windows](https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-windows), [mac](https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-mac)).
 
-
-***
-
+## NER Trainer
 
 * **not enough free memory on hard disk**
 
