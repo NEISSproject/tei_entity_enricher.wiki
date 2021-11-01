@@ -1,5 +1,7 @@
 ## NER Trainer
 
+For this troubleshoot section, we assume a correctly installed NTEE. If you have trouble in the installing process, see the appropriate installation section for your operating system.
+
 * **not enough free memory on hard disk**
 
 (sample message)
