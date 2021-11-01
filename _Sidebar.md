@@ -11,4 +11,4 @@
 [installation-linux]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-linux
 [installation-windows]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-windows
 [installation-mac]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-mac
-[gui]: https://github.com/NEISSproject/tei_entity_enricher/wiki/gui
+[gui]: https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface
