@@ -5,6 +5,7 @@
 * [installation: windows][installation-windows]
 * [installation: macOS][installation-mac]
 * [user interface][gui]
+* [troubleshooting][ts]
 
 [home]: https://github.com/NEISSproject/tei_entity_enricher/wiki/home
 [reqs]: https://github.com/NEISSproject/tei_entity_enricher/wiki/system-requirements
@@ -12,3 +13,4 @@
 [installation-windows]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-windows
 [installation-mac]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-mac
 [gui]: https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface
+[ts]: https://github.com/NEISSproject/tei_entity_enricher/wiki/troubleshooting
