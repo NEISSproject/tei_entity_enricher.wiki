@@ -1,8 +1,8 @@
 ## NER Trainer
 
-* **zu wenig freier Speicher auf der Festplatte**
+* **not enough free memory on hard disk**
 
-(Beispiel-Meldung)
+(sample message)
 ```
 2021-11-01 14:48:35.768287: W tensorflow/core/framework/op_kernel.cc:1763] OP_REQUIRES failed at save_restore_v2_ops.cc:135 : Unknown:
 Failed to WriteFile: C:\Users\deus_\tei_entity_enricher\ner_trainer\models_ner\dehmel_bigger\variables\variables_temp/part-00000-of-00001.data-00000-of-00001.tempstate12295170009706012294 :
