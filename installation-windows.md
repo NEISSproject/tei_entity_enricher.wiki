@@ -1,6 +1,6 @@
 ## Step by Step Guide
-1. Optional and recommend: Download a [Miniconda installer](https://docs.conda.io/en/latest/miniconda.html#windows-installers) for Windows. Choose a version equipped with Python 3.8. Use default installation settings. To get the Anaconda Prompt after installation process, create a shortcut (on desktop or elsewhere) to `cmd /c start "Anaconda Prompt" "C:\path\to\Miniconda3\Scripts\activate"`, replacing `C:\path\to\` with the actual path to your installation.
-2. Optional and recommend: Create a virtual environment of your choice, i.e. via Python's [venv](https://docs.python.org/3/library/venv.html) package, if you already has Python installed, or in Miniconda. In this environment Python 3.8 should be installed as well as Python's package manager [pip](https://pypi.org/project/pip/) and [git](https://git-scm.com/downloads). To create a new environment in Miniconda open the Anaconda Prompt and type: `conda create -n some_name python=3.8 pip git`. You can replace `some_name` with a name of your choice. After that, activate this environment: `conda activate some_name`.
+1. Optional and recommend: For an installation into a virtual environment use i.e. Python's [venv](https://docs.python.org/3/library/venv.html) package, if you already has Python installed. Or download a [Miniconda installer](https://docs.conda.io/en/latest/miniconda.html#windows-installers) for Windows. Choose the version equipped with Python 3.8. Use default installation settings. To get the Anaconda Prompt after installation process, create a shortcut (on desktop or elsewhere) to `cmd /c start "Anaconda Prompt" "C:\path\to\Miniconda3\Scripts\activate"`, replacing `C:\path\to\` with the actual path to your installation.
+2. Optional and recommend: Create a virtual environment of your choice. In this environment Python 3.8 should be installed as well as Python's package manager [pip](https://pypi.org/project/pip/) and [git](https://git-scm.com/downloads). To create a new environment with Miniconda installed, open the Anaconda Prompt. There should be a line prefix `(base)`, meaning that currently the base environment is activated. Type: `conda create -n some_name python=3.8 pip git`. You can replace `some_name` with a name of your choice. After that, activate this environment: `conda activate some_name`.
 3. If you skipped the previous optional steps, open a terminal with Python 3.8, pip and git installed.
 4. Update pip and the package *setuptools*: `python -m pip install -U pip && pip install -U setuptools`.
 5. Create a project folder anywhere in your file system and get to this folder in your terminal.
@@ -15,7 +15,3 @@ At this Point it is possible to start NTEE by changing to the project folder and
 Error in terminal: **Microsoft Visual C++ 14.0 or greater is required.**
 - Explanation: The Error occurs trying to install the pip package *python-Levenshtein* due to it' s dependency on an installed C++ compiler.
 - Solution: Use `conda install python-Levenshtein` instead.
-
-Error in terminal: **ModuleNotFoundError: No module named 'cairo'.**
-- Explanation: *tba*
-- Solution: Use `conda install pycairo` instead.
