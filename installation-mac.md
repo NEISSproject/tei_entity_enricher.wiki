@@ -7,7 +7,7 @@
 6. Get NTEE and the incorporated NER Trainer: `git clone https://github.com/NEISSproject/tei_entity_enricher.git && git clone https://github.com/NEISSproject/tf2_neiss_nlp.git`. In the project folder there should be two subfolders now.
 7. Change to the folder "tf2_neiss_nlp" and install the required packages for the NER Trainer: `pip install -r requirements.txt`.
 8. Install the *tfneissnlp* package itself: `python -m setup develop`. After this, check the list of installed packages to confirm that *tfneissnlp* is installed correctly: `pip list`.
-9. Change to the folder "tei_entity_enricher" and install the required packages for NTEE: `pip install -r requirements.txt`.
+9. Change to the folder "tei_entity_enricher". If you want the latest updates and fixes, change the branch: `git checkout devel`. Install the required packages for NTEE: `pip install -r requirements.txt`
 10. Install the *tei-entity-enricher* package itself: `python -m setup develop`. After this, check the list of installed packages to confirm that *tei-entity-enricher* is installed correctly.
 
 At this Point it is possible to start NTEE by changing to the project folder and typing: `ntee-start`. Four warning messages concerning CUDA and missing GPU support can be ignored in the starting process. Finally the user interface is accessible from a browser, which should open automatically.
