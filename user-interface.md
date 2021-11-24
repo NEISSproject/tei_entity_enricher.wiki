@@ -1,5 +1,5 @@
 ## Streamlit
-NTEE's is a [Streamlit](https://streamlit.io/) app running on a local server on port 8501 accessible with a browser. Streamlit comes with an internal Cache, which can be cleared, if any runtime error occurs. Furthermore a screencast recorder is available, delivering the opportunity to create video and audio recordings of the running app. Both features can be accessed pressing the menu button in the upper right corner of the user interface.
+NTEE's frontend is a [Streamlit](https://streamlit.io/) app running on a local server on port 8501 accessible with a browser. Streamlit comes with an internal Cache, which can be cleared, if any runtime error occurs. Furthermore a screencast recorder is available, delivering the opportunity to create video and audio recordings of the running app. Both features can be accessed pressing the menu button in the upper right corner of the user interface.
 ## Configurations
 ### TEI Reader Config
 ### Entity Definition
