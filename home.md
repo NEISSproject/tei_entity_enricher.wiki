@@ -5,3 +5,5 @@ Due to the fact that each digital edition project follows its own markup guideli
 With the help of a few manually pre-marked texts, NTEE therefore allowes to train a specified neural network, which then determines entities following the respective edition guidelines.
 
 In addition, NTEE supports the identification of the entities found. This is done on the one hand by the possibility to create and maintain an individual entity library for different edition projects and on the other hand by providing suggestions for links to entity datasets retrieved from the wikidata.org and the German National Library databases. These links can then be easily incorporated into the TEI files as identifying references.
+
+**This wiki is still work in progress.**
