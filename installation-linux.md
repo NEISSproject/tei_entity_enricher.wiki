@@ -12,6 +12,6 @@
 
 At this Point it is possible to start NTEE by changing to the project folder and typing: `ntee-start`. Four warning messages concerning CUDA and missing GPU support can be ignored in the starting process. Finally the user interface is accessible from a browser, which should open automatically.
 ## Troubleshooting
-Error in terminal: **error: command 'x86_64-linux-gnu-gcc' failed with exit status 1 // ERROR: Failed building wheel for python-Levenshtein**
+Errors in terminal: **error: command 'x86_64-linux-gnu-gcc' failed with exit status 1** [...] **ERROR: Failed building wheel for python-Levenshtein**
 - Explanation: The Error occurs trying to install the pip package *python-Levenshtein* due to it' s dependency on an installed C++ compiler.
 - Solution: Install *python3-dev* and *build-essential* as necessary support for compilation of C and C++ code: `sudo apt install python3-dev && sudo apt install build-essential`.
