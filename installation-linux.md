@@ -5,7 +5,7 @@
 4. Update pip and the package *setuptools*: `pip install -U pip setuptools`.
 5. Create a project folder anywhere in your file system and get to this folder in your terminal.
 6. Get NTEE and the incorporated NER Trainer: `git clone https://github.com/NEISSproject/tei_entity_enricher.git && git clone https://github.com/NEISSproject/tf2_neiss_nlp.git`. In the project folder there should be two subfolders now.
-7. Change to the folder "tf2_neiss_nlp" and install the required packages for the NER Trainer: `pip install -r requirements.txt`.
+7. Change to the folder "tf2_neiss_nlp" and install the required packages for the NER Trainer: `pip install -r requirements.txt`. If an error occurs, see subsection [Troubleshooting](#troubleshooting) below on this page, find a solution and repeat this step.
 8. Install the *tfneissnlp* package itself: `python -m setup develop`. After this, check the list of installed packages to confirm that *tfneissnlp* is installed correctly: `pip list`.
 9. Change to the folder "tei_entity_enricher". If you want the latest updates and fixes, change the branch: `git checkout devel`. Install the required packages for NTEE: `pip install -r requirements.txt`.
 10. Install the *tei-entity-enricher* package itself: `python -m setup develop`. After this, check the list of installed packages to confirm that *tei-entity-enricher* is installed correctly.
