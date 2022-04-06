@@ -2,7 +2,7 @@ For this troubleshoot section, we assume a correctly installed NTEE. If you have
 
 ## NER Trainer
 
-* **not enough free memory on hard disk**
+* **not enough free memory on hard disk during training process**
 
 (sample message)
 ```
