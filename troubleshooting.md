@@ -7,7 +7,7 @@ For this troubleshoot section, we assume a correctly installed NTEE. If you have
 (sample message)
 ```
 2021-11-01 14:48:35.768287: W tensorflow/core/framework/op_kernel.cc:1763] OP_REQUIRES failed at save_restore_v2_ops.cc:135 : Unknown:
-Failed to WriteFile: C:\Users\deus_\tei_entity_enricher\ner_trainer\models_ner\dehmel_bigger\variables\variables_temp/part-00000-of-00001.data-00000-of-00001.tempstate12295170009706012294 :
+Failed to WriteFile: C:\Users\test\tei_entity_enricher\ner_trainer\models_ner\test_model\variables\variables_temp/part-00000-of-00001.data-00000-of-00001.tempstate12295170009706012294 :
 Es steht nicht genug Speicherplatz auf dem Datentrger zur Verfgung.
 
 CRITICAL 2021-11-01 14:48:38,144             tfaip.util.logging: Uncaught exception
