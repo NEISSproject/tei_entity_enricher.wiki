@@ -3,9 +3,13 @@ NTEE's frontend is a [Streamlit](https://streamlit.io/) app running on a local s
 ## Configurations
 ### TEI Reader Config
 ### Entity Definition
-### Read Entity Mapping
+### TEI Read Entity Mapping
 ### Groundtruth Builder
-### Writer Entity Mapping
-## NER Trainer
-## Prediction
+### TEI Write Entity Mapping
+### Link Suggestion Categories
+## Training and Prediction
+### NER Trainer
+### Resume Training
+### Evaluate Training
+### NER Prediction
 ## Postprocessing
