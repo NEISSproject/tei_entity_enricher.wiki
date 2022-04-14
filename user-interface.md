@@ -6,10 +6,8 @@ When reading or writing a TEI file, NTEE basically processes the content of the 
 
 The screen consists of 3 expander elements:
 
-* "Existing TEI Reader Configs" shows an overview of existing TEI Reader configurations. In any case, here you can see those settings that are available as templates.
-
+* "Existing TEI Reader Configs" shows an overview of the existing TEI Reader configurations. In any case, you can see here the settings that are available as templates. These templates are examples of which XML elements could usefully be excluded from processing, e.g. the contents of `<sic>` if your TEI files also include a corrected variant of the text passage in question, usually in an adjacent `<corr>` element. So in this case, the content of `<corr>` would be processed and that of `<sic>` ignored, resulting in the overall coherent sentence order.
 * "Add or edit existing TEI Reader Config" allows you to add a new configuration or copy, delete and edit an existing one. Template configurations cannot be edited or deleted. If you want to change one of them, duplicate it. 
-
 * "Test TEI Reader Config" offers the possibility to view the plain textual content of a TEI file filtered by a selected TEI Reader configuration.
 ### Entity Definition
 ### TEI Read Entity Mapping
