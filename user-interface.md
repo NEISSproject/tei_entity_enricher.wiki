@@ -5,11 +5,12 @@ NTEE's frontend is a [Streamlit](https://streamlit.io/) app running on a local s
 When reading or writing a TEI file, NTEE basically processes the content of the `<text>` element mandatory in the TEI standard. With a TEI reader configuration, you can exclude the content of certain XML elements within this `<text>` element. You can also specify which XML elements contain comments, since the comment text must be processed separately from the main text so that the consistency of the two texts, i.e. the meaningful order of the sentences, does not get lost.
 
 The screen consists of 3 expander elements:
-"Existing TEI Reader Configs" shows an overview of existing TEI Reader configurations. In any case, here you can see those settings that are available as templates.
 
-"Add or edit existing TEI Reader Config" allows you to add a new configuration or copy, delete and edit an existing one. Template configurations cannot be edited or deleted. If you want to change one of them, duplicate it. 
+* "Existing TEI Reader Configs" shows an overview of existing TEI Reader configurations. In any case, here you can see those settings that are available as templates.
 
-"Test TEI Reader Config" offers the possibility to view the plain textual content of a TEI file filtered by a selected TEI Reader configuration.
+* "Add or edit existing TEI Reader Config" allows you to add a new configuration or copy, delete and edit an existing one. Template configurations cannot be edited or deleted. If you want to change one of them, duplicate it. 
+
+* "Test TEI Reader Config" offers the possibility to view the plain textual content of a TEI file filtered by a selected TEI Reader configuration.
 ### Entity Definition
 ### TEI Read Entity Mapping
 ### Groundtruth Builder
