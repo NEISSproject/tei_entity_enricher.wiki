@@ -14,5 +14,5 @@
 [installation-windows]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-windows
 [installation-mac]: https://github.com/NEISSproject/tei_entity_enricher/wiki/installation-mac
 [gui]: https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface
-[guide-wa]: https://github.com/NEISSproject/tei_entity_enricher/wiki/guide:-workflow-example
+[guide-wa]: https://github.com/NEISSproject/tei_entity_enricher/wiki/guide:-a-workflow-example
 [ts]: https://github.com/NEISSproject/tei_entity_enricher/wiki/troubleshooting
