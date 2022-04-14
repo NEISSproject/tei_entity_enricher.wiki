@@ -2,6 +2,14 @@
 NTEE's frontend is a [Streamlit](https://streamlit.io/) app running on a local server on port `8501` accessible with a browser `http://localhost:8501`. Streamlit comes with an internal Cache, which can be cleared, if any runtime error occurs. Furthermore a screencast recorder is available, delivering the opportunity to create video and audio recordings of the running app. Both features can be accessed pressing the menu button `≡` in the upper right corner of the user interface.
 ## 1. Configurations
 ### TEI Reader Config
+When reading or writing a TEI file, NTEE processes the content of the `<text>` element, which is compulsory in the TEI standard. With a TEI Reader configuration you can exclude the content of specific XML elements inside those `<text>` element. Furthermore, you can define which XML elements contain comments, since comment text must be processed separately from the main text in order not to lose the consistency of both texts, i.e. the meaningful order of the sentences.
+
+The screen consists of 3 expander elements:
+"Existing TEI Reader Configs" shows an overview of existing TEI Reader configurations. In any case, here you can see those settings that are available as templates.
+
+"Add or edit existing TEI Reader Config" allows you to add a new configuration or copy, delete and edit an existing one. Template configurations cannot be edited or deleted. If you want to change one of them, duplicate it. 
+
+"Test TEI Reader Config" offers the possibility to view the plain textual content of a TEI file filtered by a selected TEI Reader configuration.
 ### Entity Definition
 ### TEI Read Entity Mapping
 ### Groundtruth Builder
