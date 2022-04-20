@@ -20,12 +20,14 @@ The screen consists of 2 expander elements:
 * **"Existing Entity Definitions"** shows an overview of the existing Entity Definitions. In any case, you can see here the settings that are available as templates.
 * **"Add or edit existing Entity Definition"** allows you to add a new definitions or copy, delete and edit an existing one. Template definitions cannot be edited or deleted. If you want to change one of them, duplicate it and edit the copy.
 ### TEI Read Entity Mapping
-Description
+In order for NTEE to recognize the entities of an Entity Definition in TEI files, a mapping between the entities and XML elements of a TEI file is necessary. Such mappings, which are essentially for reading XML files in the course of groundstruth building, can be created here.
 
-(IMAGE tba)
+![TEI Read Entity Mapping](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/tei_read_entity_mapping.png)
 
-The screen consists of X expander elements:
-* **""**
+The screen consists of 3 expander elements:
+* **"Existing TEI Read Entity Mappings"** shows an overview of the existing TEI Read Entity Mappings. In any case, you can see here the settings that are available as templates.
+* **"Add or edit existing TEI Read Entity Mapping"** allows you to add a new mappings or copy, delete and edit an existing one. Template mappings cannot be edited or deleted. If you want to change one of them, duplicate it and edit the copy.
+* **"Test TEI Read Entity Mapping"** offers the possibility to view the textual content of a TEI file filtered by a selected TEI Reader configuration and TEI Read Entity mapping, with recognized entities highlighted in color.
 ### Groundtruth Builder
 Description
 
