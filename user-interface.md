@@ -14,7 +14,7 @@ The screen consists of 3 expander elements:
 ### Entity Definition
 Under this menu item the entity classes are defined that are to be learned and predicted in the later course of the NTEE workflow. The definition here is still TEI-independent, i.e. without reference to XML elements. (This reference between the entity classes and their associated XML elements is first established under the menu item [TEI Read Entity Mapping](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#tei-read-entity-mapping).) In addition to the entity definition itself, a "Link Suggestion Category" definition can also be performed here for each of the individual entity classes. These are categories from the Wikidata Knowledge Graph that are used in the course of Named Entity Linking (NEL) during postprocessing. More information on these topics can be found here: [Link Suggestion Categories](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#link-suggestion-categories), [Postprocessing](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#3-postprocessing).
 
-(IMAGE tba)
+![Entity Definition](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/entity_definition.png)
 
 The screen consists of 2 expander elements:
 * **"Existing Entity Definitions"** shows an overview of the existing Entity Definitions. In any case, you can see here the settings that are available as templates.
