@@ -4,7 +4,7 @@ NTEE's frontend is a [Streamlit](https://streamlit.io/) app running on a local s
 ### TEI Reader Config
 When reading or writing a TEI file, NTEE basically processes the content of the `<text>` element mandatory in the TEI standard. With a TEI reader configuration, you can exclude the content of certain XML elements within this `<text>` element. You can also specify which XML elements contain notes, since the note text must be processed separately from the main text so that the consistency of the two texts, i.e. the meaningful order of the sentences, does not get lost.
 
-(IMAGE tba)
+![TEI Reader Config](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/tei_reader_config.png)
 
 The screen consists of 3 expander elements:
 
