@@ -29,12 +29,14 @@ The screen consists of 3 expander elements:
 * **"Add or edit existing TEI Read Entity Mapping"** allows you to add a new mappings or copy, delete and edit an existing one. Template mappings cannot be edited or deleted. If you want to change one of them, duplicate it and edit the copy.
 * **"Test TEI Read Entity Mapping"** offers the possibility to view the textual content of a TEI file filtered by a selected TEI Reader configuration and TEI Read Entity mapping, with recognized entities highlighted in color.
 ### Groundtruth Builder
-Description
+A prerequisite for training an entity tagger is a Groundtruth, i.e., annotated data against which a neural network can be trained to recognize the desired entities according to an entity definition and mapping in TEI files ([NER Trainer](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#ner-trainer)).
 
-(IMAGE tba)
+![Groundtruth Builder](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/groundtruth-builder.png)
 
-The screen consists of X expander elements:
-* **""**
+The screen consists of 3 expander elements:
+* **"Build new Groundtruth"** allows to convert TEI files into a Groundtruth definition (internally saved in a JSON format), which can be used in the NER Trainer. Besides a TEI Reader configuration and an Entity Read mapping, a language has to be selected and a ratio of training, validation and test data has to be defined. The language selection is relevant to ensure the correct sentence separation in the processing of the training data. The split of the training data into training, validation and test data is necessary to evaluate the performance of the trained entity tagger during and after the training process. During training, the validation set is used to measure performance. After training, a trained model can be evaluated using the test set in the [Evaluate Training](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#evaluate-training) menu item. In addition, the shuffle options "Shuffle By TEI File" and "Shuffle By Sentence" are available in the Groundtruth Builder: The former is recommended when multiple TEI files are used as input data for Groundtruth building. The latter is suitable for the case when only a few TEI files are available. The shuffle process randomly distributes the input data among the three datasets mentioned (Training, Validation, Test). Depending on the selected shuffle option, this is then done either using entire TEI files or individual sentences.
+* **"Delete existing Groundtruth"** allows you to delete a given Groundtruth.
+* **"Show existing Groundtruth"** shows an overview of the existing Groundtruths. In any case, you can see here the datasets that are available as templates. The summary table presented lists the number of entity instances in a Groundtruth in each of the three data sets. The "Devel" set is the validation set.
 ### TEI Write Entity Mapping
 Description
 
