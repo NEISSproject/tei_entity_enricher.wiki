@@ -4,6 +4,8 @@ NTEE's frontend is a [Streamlit](https://streamlit.io/) app running on a local s
 ### TEI Reader Config
 When reading or writing a TEI file, NTEE basically processes the content of the `<text>` element mandatory in the TEI standard. With a TEI reader configuration, you can exclude the content of certain XML elements within this `<text>` element. You can also specify which XML elements contain notes, since the note text must be processed separately from the main text so that the consistency of the two texts, i.e. the meaningful order of the sentences, does not get lost.
 
+(IMAGE tba)
+
 The screen consists of 3 expander elements:
 
 * **"Existing TEI Reader Configs"** shows an overview of the existing TEI Reader configurations. In any case, you can see here the settings that are available as templates. These templates are examples of which XML elements could usefully be excluded from processing, e.g. the contents of `<sic>` if your TEI files also include a corrected variant of the text passage in question, usually in an adjacent `<corr>` element. So in this case, the content of `<corr>` would be processed and that of `<sic>` ignored, resulting in the overall coherent sentence order.
@@ -12,17 +14,72 @@ The screen consists of 3 expander elements:
 ### Entity Definition
 Under this menu item the entity classes are defined that are to be learned and predicted in the later course of the NTEE workflow. The definition here is still TEI-independent, i.e. without reference to XML elements. (This reference between the entity classes and their associated XML elements is first established under the menu item [TEI Read Entity Mapping](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#tei-read-entity-mapping).) In addition to the entity definition itself, a "Link Suggestion Category" definition can also be performed here for each of the individual entity classes. These are categories from the Wikidata Knowledge Graph that are used in the course of Named Entity Linking (NEL) during postprocessing. More information on these topics can be found here: [Link Suggestion Categories](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#link-suggestion-categories), [Postprocessing](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#3-postprocessing).
 
+(IMAGE tba)
+
 The screen consists of 2 expander elements:
 * **"Existing Entity Definitions"** shows an overview of the existing Entity Definitions. In any case, you can see here the settings that are available as templates.
 * **"Add or edit existing Entity Definition"** allows you to add a new definitions or copy, delete and edit an existing one. Template definitions cannot be edited or deleted. If you want to change one of them, duplicate it and edit the copy.
 ### TEI Read Entity Mapping
+Description
 
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
 ### Groundtruth Builder
+Description
+
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
 ### TEI Write Entity Mapping
+Description
+
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
 ### Link Suggestion Categories
+Description
+
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
 ## 2. Training and Prediction
 ### NER Trainer
+Description
+
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
 ### Resume Training
+Description
+
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
 ### Evaluate Training
+Description
+
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
 ### NER Prediction
+Description
+
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
 ## 3. Postprocessing
+Description
+
+(IMAGE tba)
+
+The screen consists of X expander elements:
+* **""**
