@@ -38,19 +38,22 @@ The screen consists of 3 expander elements:
 * **"Delete existing Groundtruth"** allows you to delete a given Groundtruth.
 * **"Show existing Groundtruth"** shows an overview of the existing Groundtruths. In any case, you can see here the datasets that are available as templates. The summary table presented lists the number of entity instances in a Groundtruth in each of the three data sets. The "Devel" set is the validation set.
 ### TEI Write Entity Mapping
-Description
+Analogous to TEI Read Entity mappings, it must be defined how recognized entities are written back to TEI files. A TEI Write Entity mapping is therefore only necessary for the prediction process.
 
-(IMAGE tba)
+![TEI Write Entity Mapping](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/tei_write_entity_mapping.png)
 
-The screen consists of X expander elements:
-* **""**
+The screen consists of 3 expander elements:
+* **"Existing TEI Write Entity Mappings"** shows an overview of the existing TEI Write Entity mappings. In any case, you can see here the settings that are available as templates.
+* **"Add or edit existing TEI Write Entity Mappings"** allows you to add a new mappings or copy, delete and edit an existing one. Template mappings cannot be edited or deleted. If you want to change one of them, duplicate it and edit the copy.
+* **"Test TEI Write Entity Mapping"** offers the possibility to view the textual content of a TEI file filtered by a selected TEI Reader configuration and TEI Write Entity mapping, with recognized entities highlighted in color.
 ### Link Suggestion Categories
-Description
+Part of the postprocessing is the so-called Named Entity Linking (NEL), the process in which Unified Resource Identifiers (URI) are assigned to the individual recognized entities, for example "https://d-nb.info/gnd/4005728-8" to the city and state of Berlin. For the manual, user-executed NEL process, NTEE provides database access to the Wikidata Knowledge Graph as support. The Link Suggestion Categories defined here in this menu are each associated with one or more classes of the Wikidata ontology. This mapping can be used in postprocessing to narrow down the entity identification suggestions determined by NTEE to those entities that are directly or indirectly part of the Wikidata ontology class(es) specified here. If multiple Wikidata classes are specified in a Link Suggestion Category, the association query to the database is positive as soon as the entity in question is directly or indirectly part of at least one of the specified Wikidata classes. Practical to note: Link Suggestion Categories defined here still need to be assigned to individual entities in an Entity Definition ([Entity Definition](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#entity-definition)) in order to be used in postprocessing.
 
-(IMAGE tba)
+![Link Suggestion Categories](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/link_suggestion_categories.png)
 
-The screen consists of X expander elements:
-* **""**
+The screen consists of 2 expander elements:
+* **"Existing Link Suggestion Category Definitions"** shows an overview of the existing Link Suggestion categories. In any case, you can see here the categories that are available as templates.
+* **"Add or edit existing Link Suggestion Categories"** allows you to add a new categories or copy, delete and edit an existing one. Template categories cannot be edited or deleted. If you want to change one of them, duplicate it and edit the copy.
 ## 2. Training and Prediction
 ### NER Trainer
 Description
