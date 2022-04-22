@@ -2,6 +2,33 @@
 
 ```
 📦<project folder>
+ ┣ 📂config
+ ┃ ┗ 📂postprocessing
+ ┃   ┣ 📜entity_library.json
+ ┃   ┣ 📜furtherIds_config.json
+ ┃   ┣ 📜gnd_apilist.json
+ ┃   ┗ 📜link_sugesstion_categories.json
+ ┣ 📂ner_prediction
+ ┣ 📂ner_trainer
+ ┃ ┣ 📂models_ner
+ ┃ ┃ ┗ 📂example_entity_tagger
+ ┃ ┣ 📂models_pretrained
+ ┃ ┃ ┗ 📂default_bert
+ ┃ ┃   ┗ 📂example_language_model
+ ┃ ┣ 📂templates
+ ┃ ┃ ┣ 📂data
+ ┃ ┃ ┃ ┗ 📜conll_small_val.json
+ ┃ ┃ ┣ 📂hf_cache
+ ┃ ┃ ┣ 📂lists
+ ┃ ┃ ┃ ┗ 📜conll_small_val.lst
+ ┃ ┃ ┣ 📂tags
+ ┃ ┃ ┃ ┣ 📜germeval_wp.txt
+ ┃ ┃ ┃ ┗ 📜tags_conll.txt
+ ┃ ┃ ┣ 📂tokenizer
+ ┃ ┃ ┃ ┗ 📜tokenizer_de.subwords
+ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┗ 📜trainer_params.json
+ ┣ 📂NTD
  ┣ 📂tei_entity_enricher
  ┃ ┣ 📂tei_entity_enricher
  ┃ ┃ ┣ 📂images
@@ -328,143 +355,147 @@
  ┃ ┣ 📜requirements.txt
  ┃ ┣ 📜setup.cfg
  ┃ ┗ 📜setup.py
- ┗ 📂tf2_neiss_nlp
-   ┣ 📂tfaip_addons
-   ┃ ┣ 📂baselayers
-   ┃ ┃ ┣ 📜activation.py
-   ┃ ┃ ┣ 📜util.py
-   ┃ ┃ ┗ 📜__init__.py
-   ┃ ┣ 📂transformer
-   ┃ ┃ ┣ 📂attention
-   ┃ ┃ ┃ ┣ 📜layers.py
-   ┃ ┃ ┃ ┣ 📜masking.py
-   ┃ ┃ ┃ ┣ 📜multiheadattention.py
-   ┃ ┃ ┃ ┣ 📜positional_encoding.py
-   ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┗ 📜__init__.py
-   ┃ ┣ 📂util
-   ┃ ┃ ┃ ┣ 📂file
-   ┃ ┃ ┃ ┣ 📜pai_file.py
-   ┃ ┃ ┃ ┣ 📜ref.py
-   ┃ ┃ ┃ ┣ 📜stringmapper.py
-   ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┗ 📜__init__.py
-   ┃ ┗ 📜__init__.py
-   ┣ 📂tfaip_scenario
-   ┃ ┣ 📂nlp
-   ┃ ┃ ┣ 📂bert_pretraining
-   ┃ ┃ ┃ ┣ 📂mlm
-   ┃ ┃ ┃ ┃ ┣ 📜model.py
-   ┃ ┃ ┃ ┃ ┣ 📜scenario.py
-   ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┣ 📂nsp
-   ┃ ┃ ┃ ┃ ┣ 📜model.py
-   ┃ ┃ ┃ ┃ ┣ 📜scenario.py
-   ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┣ 📂sop
-   ┃ ┃ ┃ ┃ ┣ 📜model.py
-   ┃ ┃ ┃ ┃ ┣ 📜scenario.py
-   ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┣ 📂data
-   ┃ ┃ ┃ ┣ 📂processors
-   ┃ ┃ ┃ ┃ ┣ 📜mlm_task.py
-   ┃ ┃ ┃ ┃ ┣ 📜ner_task.py
-   ┃ ┃ ┃ ┃ ┣ 📜nlp_base.py
-   ┃ ┃ ┃ ┃ ┣ 📜nsp_task.py
-   ┃ ┃ ┃ ┃ ┣ 📜sop_task.py
-   ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┣ 📜from_datasets.py
-   ┃ ┃ ┃ ┣ 📜mlm.py
-   ┃ ┃ ┃ ┣ 📜ner.py
-   ┃ ┃ ┃ ┣ 📜ner_params.py
-   ┃ ┃ ┃ ┣ 📜nlp_base.py
-   ┃ ┃ ┃ ┣ 📜nlp_base_params.py
-   ┃ ┃ ┃ ┣ 📜nsp.py
-   ┃ ┃ ┃ ┣ 📜sop.py
-   ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┣ 📂ner
-   ┃ ┃ ┃ ┣ 📂scripts
-   ┃ ┃ ┃ ┃ ┣ 📜prediction_ner.py
-   ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┣ 📜model.py
-   ┃ ┃ ┃ ┣ 📜scenario.py
-   ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┣ 📂util
-   ┃ ┃ ┃ ┣ 📂tools
-   ┃ ┃ ┃ ┃ ┣ 📜convert_old_models.py
-   ┃ ┃ ┃ ┃ ┣ 📜evaluate_ner_csv.py
-   ┃ ┃ ┃ ┃ ┣ 📜join_lav_json.py
-   ┃ ┃ ┃ ┃ ┣ 📜ner_data_generator.py
-   ┃ ┃ ┃ ┃ ┣ 📜split_ner_list_by_length.py
-   ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┣ 📜create_vocabs.py
-   ┃ ┃ ┃ ┣ 📜hf_helper.py
-   ┃ ┃ ┃ ┣ 📜list_lav_callback.py
-   ┃ ┃ ┃ ┣ 📜ner_eval.py
-   ┃ ┃ ┃ ┣ 📜ner_eval_token.py
-   ┃ ┃ ┃ ┣ 📜nlp_helper.py
-   ┃ ┃ ┃ ┣ 📜transformer.py
-   ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┗ 📜__init__.py
-   ┃ ┗ 📜__init__.py
-   ┣ 📂tfaip_scenario_test
-   ┃ ┣ 📂nlp
-   ┃ ┃ ┣ 📂workdir
-   ┃ ┃ ┃ ┣ 📂data
-   ┃ ┃ ┃ ┃ ┣ 📂conll
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜conll_small_val.json
-   ┃ ┃ ┃ ┃ ┃ ┗ 📜small_val_std_ner.txt
-   ┃ ┃ ┃ ┃ ┣ 📂dewcr_nsp
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_nsp_debug.json
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_nsp_senlist_debug.json
-   ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┃ ┣ 📂dewcr_sop
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_sop_debug.json
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_sop_debug10.json
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_sop_seg_debug.json
-   ┃ ┃ ┃ ┃ ┃ ┗ 📜dewcr_sop_senlist_debug.json
-   ┃ ┃ ┃ ┃ ┣ 📂ler
-   ┃ ┃ ┃ ┃ ┃ ┗ 📜ler.conll_fg_debug.json
-   ┃ ┃ ┃ ┃ ┣ 📂paifile
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜a_a_l_aal23c00_88019833.tif
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜a_a_l_aal23c00_88019833.tif.json
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜test.json
-   ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┃ ┣ 📂tags
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜ler_fg.txt
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜paifile_tags.txt
-   ┃ ┃ ┃ ┃ ┃ ┣ 📜tags_conll.txt
-   ┃ ┃ ┃ ┃ ┃ ┗ 📜tags_germeval_14.txt
-   ┃ ┃ ┃ ┃ ┣ 📂tokenizer
-   ┃ ┃ ┃ ┃ ┃ ┗ 📜tokenizer_de.subwords
-   ┃ ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┃ ┣ 📂lists
-   ┃ ┃ ┃ ┃ ┣ 📜conll_json_val_small.lst
-   ┃ ┃ ┃ ┃ ┣ 📜conll_txt_val_small.lst
-   ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_debug.lst
-   ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_full.lst
-   ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_msen_debug.lst
-   ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_msen_nsp_debug.lst
-   ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_nsp_debug.lst
-   ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_seg_debug.lst
-   ┃ ┃ ┃ ┃ ┣ 📜ler_debug.lst
-   ┃ ┃ ┃ ┃ ┣ 📜paifile_rvl.lst
-   ┃ ┃ ┃ ┃ ┣ 📜paifile_small.lst
-   ┃ ┃ ┃ ┃ ┗ 📜textclass_txt.lst
-   ┃ ┃ ┃ ┗ 📜__init__.py
-   ┃ ┃ ┣ 📜template.py
-   ┃ ┃ ┣ 📜test_mlm_bert.py
-   ┃ ┃ ┣ 📜test_ner.py
-   ┃ ┃ ┣ 📜test_nsp_bert.py
-   ┃ ┃ ┣ 📜test_sop_bert.py
-   ┃ ┃ ┗ 📜__init__.py
-   ┃ ┗ 📜__init__.py
-   ┣ 📜COPYRIGHT
-   ┣ 📜LICENSE
-   ┣ 📜pyproject.toml
-   ┣ 📜README.md
-   ┣ 📜requirements.txt
-   ┣ 📜setup.cfg
-   ┗ 📜setup.py
+ ┣ 📂tf2_neiss_nlp
+ ┃ ┣ 📂tfaip_addons
+ ┃ ┃ ┣ 📂baselayers
+ ┃ ┃ ┃ ┣ 📜activation.py
+ ┃ ┃ ┃ ┣ 📜util.py
+ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┣ 📂transformer
+ ┃ ┃ ┃ ┣ 📂attention
+ ┃ ┃ ┃ ┃ ┣ 📜layers.py
+ ┃ ┃ ┃ ┃ ┣ 📜masking.py
+ ┃ ┃ ┃ ┃ ┣ 📜multiheadattention.py
+ ┃ ┃ ┃ ┃ ┣ 📜positional_encoding.py
+ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┣ 📂util
+ ┃ ┃ ┃ ┃ ┣ 📂file
+ ┃ ┃ ┃ ┃ ┣ 📜pai_file.py
+ ┃ ┃ ┃ ┃ ┣ 📜ref.py
+ ┃ ┃ ┃ ┃ ┣ 📜stringmapper.py
+ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┣ 📂tfaip_scenario
+ ┃ ┃ ┣ 📂nlp
+ ┃ ┃ ┃ ┣ 📂bert_pretraining
+ ┃ ┃ ┃ ┃ ┣ 📂mlm
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜model.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜scenario.py
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┣ 📂nsp
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜model.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜scenario.py
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┣ 📂sop
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜model.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜scenario.py
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┣ 📂data
+ ┃ ┃ ┃ ┃ ┣ 📂processors
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜mlm_task.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜ner_task.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜nlp_base.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜nsp_task.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜sop_task.py
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┣ 📜from_datasets.py
+ ┃ ┃ ┃ ┃ ┣ 📜mlm.py
+ ┃ ┃ ┃ ┃ ┣ 📜ner.py
+ ┃ ┃ ┃ ┃ ┣ 📜ner_params.py
+ ┃ ┃ ┃ ┃ ┣ 📜nlp_base.py
+ ┃ ┃ ┃ ┃ ┣ 📜nlp_base_params.py
+ ┃ ┃ ┃ ┃ ┣ 📜nsp.py
+ ┃ ┃ ┃ ┃ ┣ 📜sop.py
+ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┣ 📂ner
+ ┃ ┃ ┃ ┃ ┣ 📂scripts
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜prediction_ner.py
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┣ 📜model.py
+ ┃ ┃ ┃ ┃ ┣ 📜scenario.py
+ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┣ 📂util
+ ┃ ┃ ┃ ┃ ┣ 📂tools
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜convert_old_models.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜evaluate_ner_csv.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜join_lav_json.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜ner_data_generator.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜split_ner_list_by_length.py
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┣ 📜create_vocabs.py
+ ┃ ┃ ┃ ┃ ┣ 📜hf_helper.py
+ ┃ ┃ ┃ ┃ ┣ 📜list_lav_callback.py
+ ┃ ┃ ┃ ┃ ┣ 📜ner_eval.py
+ ┃ ┃ ┃ ┃ ┣ 📜ner_eval_token.py
+ ┃ ┃ ┃ ┃ ┣ 📜nlp_helper.py
+ ┃ ┃ ┃ ┃ ┣ 📜transformer.py
+ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┣ 📂tfaip_scenario_test
+ ┃ ┃ ┣ 📂nlp
+ ┃ ┃ ┃ ┣ 📂workdir
+ ┃ ┃ ┃ ┃ ┣ 📂data
+ ┃ ┃ ┃ ┃ ┃ ┣ 📂conll
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜conll_small_val.json
+ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📜small_val_std_ner.txt
+ ┃ ┃ ┃ ┃ ┃ ┣ 📂dewcr_nsp
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_nsp_debug.json
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_nsp_senlist_debug.json
+ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📂dewcr_sop
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_sop_debug.json
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_sop_debug10.json
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewcr_sop_seg_debug.json
+ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📜dewcr_sop_senlist_debug.json
+ ┃ ┃ ┃ ┃ ┃ ┣ 📂ler
+ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📜ler.conll_fg_debug.json
+ ┃ ┃ ┃ ┃ ┃ ┣ 📂paifile
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜a_a_l_aal23c00_88019833.tif
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜a_a_l_aal23c00_88019833.tif.json
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜test.json
+ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┃ ┣ 📂tags
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜ler_fg.txt
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜paifile_tags.txt
+ ┃ ┃ ┃ ┃ ┃ ┃ ┣ 📜tags_conll.txt
+ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📜tags_germeval_14.txt
+ ┃ ┃ ┃ ┃ ┃ ┣ 📂tokenizer
+ ┃ ┃ ┃ ┃ ┃ ┃ ┗ 📜tokenizer_de.subwords
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┃ ┣ 📂lists
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜conll_json_val_small.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜conll_txt_val_small.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_debug.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_full.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_msen_debug.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_msen_nsp_debug.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_nsp_debug.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜dewebcrawl_seg_debug.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜ler_debug.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜paifile_rvl.lst
+ ┃ ┃ ┃ ┃ ┃ ┣ 📜paifile_small.lst
+ ┃ ┃ ┃ ┃ ┃ ┗ 📜textclass_txt.lst
+ ┃ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┃ ┣ 📜template.py
+ ┃ ┃ ┃ ┣ 📜test_mlm_bert.py
+ ┃ ┃ ┃ ┣ 📜test_ner.py
+ ┃ ┃ ┃ ┣ 📜test_nsp_bert.py
+ ┃ ┃ ┃ ┣ 📜test_sop_bert.py
+ ┃ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┃ ┗ 📜__init__.py
+ ┃ ┣ 📜COPYRIGHT
+ ┃ ┣ 📜LICENSE
+ ┃ ┣ 📜pyproject.toml
+ ┃ ┣ 📜README.md
+ ┃ ┣ 📜requirements.txt
+ ┃ ┣ 📜setup.cfg
+ ┃ ┗ 📜setup.py
+ ┣ 📂TNG
+ ┣ 📂TNM
+ ┣ 📂TNW
+ ┣ 📂TR_Configs
 ```
