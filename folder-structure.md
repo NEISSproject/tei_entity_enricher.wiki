@@ -12,6 +12,13 @@
  ┣ 📂ner_trainer
  ┃ ┣ 📂models_ner
  ┃ ┃ ┗ 📂example_entity_tagger
+ ┃ ┃   ┣ 📂best
+ ┃ ┃   ┣ 📂export
+ ┃ ┃   ┣ 📂train
+ ┃ ┃   ┣ 📂validation
+ ┃ ┃   ┣ 📂variables
+ ┃ ┃   ┣ 📜train.log
+ ┃ ┃   ┗ 📜trainer_params.json
  ┃ ┣ 📂models_pretrained
  ┃ ┃ ┗ 📂default_bert
  ┃ ┃   ┗ 📂example_language_model
@@ -497,5 +504,5 @@
  ┣ 📂TNG
  ┣ 📂TNM
  ┣ 📂TNW
- ┣ 📂TR_Configs
+ ┗ 📂TR_Configs
 ```
