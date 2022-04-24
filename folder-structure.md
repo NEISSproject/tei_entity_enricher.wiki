@@ -6,7 +6,7 @@ When all menus have been called once in the graphical interface and functions ha
 📦<project folder>
  ┣ 📂config
  ┃ ┗ 📂postprocessing
- ┃   ┣ 📜entity_library.json
+ ┃   ┣ 📜[entity_library.json](https://github.com/NEISSproject/tei_entity_enricher/wiki/folder-structure#entity_libraryjson)
  ┃   ┣ 📜furtherIds_config.json
  ┃   ┣ 📜gnd_apilist.json
  ┃   ┗ 📜link_sugesstion_categories.json
