@@ -509,8 +509,20 @@ When all menus have been called once in the graphical interface and functions ha
  ┗ 📂TR_Configs
 ```
 
-## postprocessing configurations
+## postprocessing configuration files
 ### entity_library.json
 ### furtherIds_config.json
 ### gnd_apilist.json
 ### link_sugesstion_categories.json
+## ner_prediction
+## ner_trainer
+### models_ner
+### models_pretrained
+### trainer_params.json
+## NTD
+## tei_entity_enricher
+## tf2_neiss_nlp
+## TNG
+## TNM
+## TNW
+## TR_Configs
