@@ -2,7 +2,7 @@
 
 When all menus have been called once in the graphical interface and functions have been used, the folder structure of the project folder approximately corresponds to the following representation.
 
-```
+
 📦<project folder>
  ┣ 📂config
  ┃ ┗ 📂postprocessing
@@ -507,7 +507,7 @@ When all menus have been called once in the graphical interface and functions ha
  ┣ 📂TNM
  ┣ 📂TNW
  ┗ 📂TR_Configs
-```
+
 
 ## postprocessing configurations
 ### entity_library.json
