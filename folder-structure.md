@@ -2,11 +2,11 @@
 
 When all menus have been called once in the graphical interface and functions have been used, the folder structure of the project folder approximately corresponds to the following representation.
 
-
+```
 📦<project folder>
  ┣ 📂config
  ┃ ┗ 📂postprocessing
- ┃   ┣ 📜[entity_library.json](https://github.com/NEISSproject/tei_entity_enricher/wiki/folder-structure#entity_libraryjson)
+ ┃   ┣ 📜entity_library.json
  ┃   ┣ 📜furtherIds_config.json
  ┃   ┣ 📜gnd_apilist.json
  ┃   ┗ 📜link_sugesstion_categories.json
@@ -507,7 +507,7 @@ When all menus have been called once in the graphical interface and functions ha
  ┣ 📂TNM
  ┣ 📂TNW
  ┗ 📂TR_Configs
-
+```
 
 ## postprocessing configurations
 ### entity_library.json
