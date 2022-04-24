@@ -1,4 +1,4 @@
-**work in progress**
+**(work in progress)**
 
 When all menus have been called once in the graphical interface and functions have been used, the folder structure of the project folder approximately corresponds to the following representation.
 
