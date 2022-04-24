@@ -1,5 +1,7 @@
 **work in progress**
 
+When all menus have been called once in the graphical interface and functions have been used, the folder structure of the project folder approximately corresponds to the following representation.
+
 ```
 📦<project folder>
  ┣ 📂config
@@ -506,3 +508,9 @@
  ┣ 📂TNW
  ┗ 📂TR_Configs
 ```
+
+## postprocessing configurations
+### entity_library.json
+### furtherIds_config.json
+### gnd_apilist.json
+### link_sugesstion_categories.json
