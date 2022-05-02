@@ -56,3 +56,8 @@ Traceback (most recent call last):
 UnicodeDecodeError: 'utf-8' codec can't decode byte 0xe4 in position 240: invalid continuation byte
 
 ```
+## Postprocessing
+
+* **currently the "Add missing IDs" function of the Entity Library expander overwrittes the furtherIds values of entity, for which a missing ID could be added**
+
+This will be fixed in an upcoming NTEE version.
