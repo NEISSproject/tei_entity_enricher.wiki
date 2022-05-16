@@ -56,12 +56,13 @@ The screen consists of 2 expander elements:
 * **"Add or edit existing Link Suggestion Categories"** allows you to add a new categories or copy, delete and edit an existing one. Template categories cannot be edited or deleted. If you want to change one of them, duplicate it and edit the copy.
 ## 2. Training and Prediction
 ### NER Trainer
-Description
+Here the training of an individual NER tagger can be started. The easiest way to do this is to use a groundtruth created in NTEE (see [Groundtruth Builder](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#groundtruth-builder)). 
 
 (IMAGE tba)
 
-The screen consists of X expander elements:
-* **""**
+The screen consists the expander element "Train Configuration" and a "Train Process Manager":
+* **"Train Configuration"** offers various setting options for a training to be performed. In any case, a pretrained language model must be selected under "Choose a pretrained model". Here, NTEE offers the possibility to choose between models from the online platform Hugging Face. In addition to models that are specialized for certain languages, a multilingual model can also be selected there. These models are optionally downloaded automatically by NTEE from Hugging Face, depending on their use. Furthermore, a name or output directory as well as the number of epochs to be trained must be specified for the NER tagger to be trained. In addition, the data with which the tagger is to be trained can be provided via two variants. On the one hand via a [Groundtruth](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#groundtruth-builder) created in NTEE (recommended variant) or on the other hand "Self-defined" via an [Entity Definition](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#entity-definition) and self-created training data in a JSON format specified by NTEE.
+* **"Train Process Manager** manages a running training. A training is always performed in the background in NTEE and the training process manager displays current information as well as the output logging of the training process. The "Start" and "Stop" buttons can be used to start or stop a training session for the current configuration. The "Clean" button can be used to completely reset a current training process. With "Refresh" or "Auto-Refresh" the current status display of the manger can be updated manually or automatically (every 5 seconds).
 ### Resume Training
 Description
 
