@@ -58,7 +58,7 @@ The screen consists of 2 expander elements:
 ### NER Trainer
 Here the training of an individual NER tagger can be started. The easiest way to do this is to use a groundtruth created in NTEE (see [Groundtruth Builder](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#groundtruth-builder)). 
 
-(IMAGE tba)
+![NER Trainer](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/ner_trainer.png)
 
 The screen consists of the expander element "Train Configuration" and a "Train Process Manager":
 * **"Train Configuration"** offers various setting options for a training to be performed. In any case, a pretrained language model must be selected under "Choose a pretrained model". Here, NTEE offers the possibility to choose between models from the online platform Hugging Face. In addition to models that are specialized for certain languages, a multilingual model can also be selected there. These models are optionally downloaded automatically by NTEE from Hugging Face, depending on their use. Furthermore, a name or output directory as well as the number of epochs to be trained must be specified for the NER tagger to be trained. In addition, the data with which the tagger is to be trained can be provided via two variants. On the one hand via a [Groundtruth](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#groundtruth-builder) created in NTEE (recommended variant) or on the other hand "Self-defined" via an [Entity Definition](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#entity-definition) and self-created training data in a JSON format specified by NTEE.
@@ -66,17 +66,17 @@ The screen consists of the expander element "Train Configuration" and a "Train P
 ### Resume Training
 Under the menu item "Resume Training" you can view the training history of NER taggers trained under [NER Trainer](https://github.com/NEISSproject/tei_entity_enricher/wiki/user-interface#ner-trainer) to decide whether it makes sense to continue the training of a tagger for further epochs. This can then be done in a separate "Resume" process manager.
 
-(IMAGE tba)
+![Resume Training](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/resume_training.png)
 
 The screen consists of a dropdown element, an expander element, a number input widget and a "Resume Process Manger":
 * **Dropdown element "Choose a NER Model to resume"** indicates which previously trained NER tagger is currently being considered.
-* **Expander element "Training course"** shows in a diagram the progressions over the training epochs of the entity-wise F1 score as well as the training loss of the current validation (or development) set. In addition, the exact values can be displayed via a slider for a specific epoch. On this basis, one can decide whether it seems reasonable to continue a training by further epochs. This is the case if it looks like either the F1 score could increase further or the loss could decrease further. Even while a training or resume is running, the training course up to the last completely executed epoch can be viewed here.
+* **Expander element "Training course"** shows in a diagram the progressions over the training epochs of the entity-wise F1 score as well as the training loss of the current validation (also called development) set. In addition, the exact values can be displayed via a slider for a specific epoch. On this basis, one can decide whether it seems reasonable to continue a training by further epochs. This is the case if it looks like either the F1 score could increase further or the loss could decrease further. Even while a training or resume is running, the training course up to the last completely executed epoch can be viewed here.
 * **Number input "Resume Training until epoch"** allows to set up to which epoch a training should be continued.
 * **"Resume Process Manager"** manages the resume training of an NER Tagger. A resume training is always performed in the background in NTEE and the resume process manager displays current information as well as the output logging of the resume process. The "Start" and "Stop" buttons can be used to start or stop a resume training session for exactly the same training configuration for which these taggers where originally trained (except the number of epochs). The "Clean" button can be used to completely reset the current resume process. With "Refresh" or "Auto-Refresh" the current status display of the manager can be updated manually or automatically (every 5 seconds).
 ### Evaluate Training
-The menu item is used to evaluate an NER tagger over test sets completely independent of the data previously used for training. It is important not to use the validation (or development) set already used in the training process, as this was used to determine the best model from the best epoch up to that point with regard to the F1 score. This means that these sets already have an influence on the training of the previous tagger in addition to the training sets.
+The menu item is used to evaluate an NER tagger over test sets completely independent of the data previously used for training. It is important not to use the validation (also called development) set already used in the training process, as this was used to determine the best model from the best epoch up to that point with regard to the F1 score. This means that these sets already have an influence on the training of the previous tagger in addition to the training sets.
 
-(IMAGE tba)
+![Evaluate Training](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/evaluate_training.png)
 
 The screen consists of a dropdown element, an expander element, another dropdown element and a "Evaluate Process Manger":
 * **Dropdown element "Choose a NER Model for evaluation"** indicates which previously trained NER tagger is currently being considered.
@@ -86,7 +86,7 @@ The screen consists of a dropdown element, an expander element, another dropdown
 ### NER Prediction
 This menu item is used to use the taggers trained in NTEE for a prediction.
 
-(IMAGE tba)
+![NER Prediction](https://github.com/NEISSproject/tei_entity_enricher/wiki/images/ner_prediction.png)
 
 The screen consists of some basic configuration elements, an expander element for choosing the data to predict and a "Prediction Process Manager":
 * In the **"Basic Configuration"** you have to specify which NER tagger should be used for prediction, a directory where the prediction results should be stored and which kind of data you want to predict ("Prediction options"). 
