@@ -81,8 +81,8 @@ When all menus have been called once in the graphical interface and functions ha
  ┃ ┃ ┃ ┃ ┣ 📜GermEval14.txt
  ┃ ┃ ┃ ┃ ┣ 📜Sturm_Edition.json
  ┃ ┃ ┃ ┃ ┣ 📜Sturm_Edition.txt
- ┃ ┃ ┃ ┃ ┣ 📜UJA_Edition.json
- ┃ ┃ ┃ ┃ ┣ 📜UJA_Edition.txt
+ ┃ ┃ ┃ ┃ ┣ 📜UJWA_Edition.json
+ ┃ ┃ ┃ ┃ ┣ 📜UJWA_Edition.txt
  ┃ ┃ ┃ ┃ ┗ 📜__init__.py
  ┃ ┃ ┃ ┣ 📂prediction
  ┃ ┃ ┃ ┃ ┣ 📂templates
@@ -288,11 +288,11 @@ When all menus have been called once in the graphical interface and functions ha
  ┃ ┃ ┃ ┣ 📂TNM
  ┃ ┃ ┃ ┃ ┣ 📜Arendt_Edition.json
  ┃ ┃ ┃ ┃ ┣ 📜Sturm_Edition.json
- ┃ ┃ ┃ ┃ ┣ 📜UJA_Edition.json
+ ┃ ┃ ┃ ┃ ┣ 📜UJWA_Edition.json
  ┃ ┃ ┃ ┃ ┗ 📜__init__.py
  ┃ ┃ ┃ ┣ 📂TNW
  ┃ ┃ ┃ ┃ ┣ 📜GermEval_Prediction_Writer.json
- ┃ ┃ ┃ ┃ ┗ 📜UJA_Prediction_Writer.json
+ ┃ ┃ ┃ ┃ ┗ 📜UJWA_Prediction_Writer.json
  ┃ ┃ ┃ ┣ 📂trainer
  ┃ ┃ ┃ ┃ ┣ 📂template_wd
  ┃ ┃ ┃ ┃ ┃ ┣ 📂templates
@@ -312,7 +312,7 @@ When all menus have been called once in the graphical interface and functions ha
  ┃ ┃ ┃ ┣ 📂TR_Configs
  ┃ ┃ ┃ ┃ ┣ 📜Arendt_Edition.json
  ┃ ┃ ┃ ┃ ┣ 📜Standard.json
- ┃ ┃ ┃ ┃ ┣ 📜UJA_Edition.json
+ ┃ ┃ ┃ ┃ ┣ 📜UJWA_Edition.json
  ┃ ┃ ┃ ┃ ┗ 📜__init__.py
  ┃ ┃ ┃ ┗ 📜__init__.py
  ┃ ┃ ┣ 📂test
