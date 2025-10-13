@@ -18,7 +18,7 @@ Unfortunately, the French model `Geotrend/bert-base-fr-cased` is no longer avail
 
 At this Point it is possible to start NTEE by changing to the project folder and typing: `ntee-start`. Four warning messages concerning CUDA and missing GPU support can be ignored in the starting process. Finally the user interface is accessible from a browser, which should open automatically.
 
-## Step by Step Guide (Legacy)
+## Step by Step Guide (outdated)
 1. NTEE should be installed into a virtual environment. For this, you can use Python's [venv](https://docs.python.org/3/library/venv.html) package, if you already has Python 3.8 installed. Or download a [Miniconda installer](https://docs.conda.io/en/latest/miniconda.html#macosx-installers) for MacOSX (pkg file). The following explanations refer to an installation with Miniconda. Choose the version equipped with Python 3.8. Use default installation settings.
 2. Create a virtual environment of your choice. In this environment Python 3.8 should be installed as well as Python's package manager [pip](https://pypi.org/project/pip/) and [git](https://git-scm.com/downloads). To create a new environment with Miniconda installed, open a terminal. There should be a line prefix `(base)`, meaning that currently the base environment is activated. Type: `conda create -n some_name python=3.8 pip git`. You can replace `some_name` with a name of your choice.
 3. Activate this environment: `conda activate some_name`.
