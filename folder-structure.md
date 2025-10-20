@@ -503,10 +503,13 @@ When all menus have been called once in the graphical interface and functions ha
  ┃ ┣ 📜requirements.txt
  ┃ ┣ 📜setup.cfg
  ┃ ┗ 📜setup.py
+ ┣ 📂transformers
+ ┃ ┗ ...
  ┣ 📂TNG
  ┣ 📂TNM
  ┣ 📂TNW
- ┗ 📂TR_Configs
+ ┣ 📂TR_Configs
+ ┗ 📜ntee_requirements.txt
 ```
 
 ## postprocessing configuration files
