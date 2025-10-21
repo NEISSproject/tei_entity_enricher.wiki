@@ -1,5 +1,5 @@
 ## Step by Step Guide
-*20.10.2025*
+*v1.1.2, 21.10.2025*
 
 Due to software obsolescence, the installation routine has changed: On the one hand, all required packages are now installed in specific versions. On the other hand, a manually adepted version of the `transformer` package has to be installed locally.
 
