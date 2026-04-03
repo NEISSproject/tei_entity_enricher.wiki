@@ -1,5 +1,5 @@
 ## Step by Step Guide
-*v1.1.2, 21.10.2025*
+*3.4.2026*
 
 Due to software obsolescence, the installation routine has changed: On the one hand, all required packages are now installed in specific versions. On the other hand, a manually adepted version of the *transformers* package has to be installed locally.
 
@@ -8,12 +8,12 @@ Due to software obsolescence, the installation routine has changed: On the one h
 3. Activate this environment: `conda activate some_name`.
 4. Set the packages *pip*, *setuptools* and *wheel* to specific versions: `pip install -U pip==23.0` and `pip install -U setuptools==67.3.1 & pip install -U wheel==0.37.1`.
 5. Create a project folder anywhere in your file system and get to this folder in your terminal.
-6. Copy `ntee_requirements.txt` from the [Unibox folder](https://unibox.uni-rostock.de/getlink/fiWt8cVBWYL9ANEb9Ra89e/) into your project folder and install the pip packages listed in this file: `pip install -r ntee_requirements.txt`. Depending on the performance of your system, this could take up to 10 minutes. If an error occurs, see subsection [Troubleshooting](#troubleshooting) below on this page, find a solution and repeat this step.
-7. Get the *transformers* package from the [Unibox folder](https://unibox.uni-rostock.de/getlink/fiWt8cVBWYL9ANEb9Ra89e/), unzip the archive and place the "transformers" folder (containing `setup.py` and other files and folders) into your project folder.
-8. Get NTEE and the incorporated NER Trainer (NTEE 1.1.2): `git clone -b 1.1.2 https://github.com/NEISSproject/tei_entity_enricher.git && git clone -b 1.2.6-ntee1.0.0 https://github.com/NEISSproject/tf2_neiss_nlp.git`. In the project folder there should be three subfolders now.
+6. Get the *transformers* package: `git clone https://github.com/marc-lemke/transformers.git`.
+7. Get NTEE and the incorporated NER Trainer (NTEE 1.1.2): `git clone -b 1.1.2 https://github.com/NEISSproject/tei_entity_enricher.git && git clone -b 1.2.6-ntee1.0.0 https://github.com/NEISSproject/tf2_neiss_nlp.git`. In the project folder there should be three subfolders now.
+8. Change to the folder "tei_entity_enricher" and install the required packages: `pip install -r requirements.txt`. Depending on the performance of your system, this could take up to 10 minutes. If an error occurs, see subsection [Troubleshooting](#troubleshooting) below on this page, find a solution and repeat this step.
 9. Change to the folder "transformers" and install the *transformers* package: `pip install -e .`. After this, check the list of installed packages to confirm that *transformers* is installed correctly: `pip list`. The local "transformers" folder should be specified as the source of the package.
 10. Change to the folder "tf2_neiss_nlp" and install the *tfneissnlp* package: `python -m setup develop`. After this, check the list of installed packages to confirm that *tfneissnlp* is installed correctly: `pip list`. The local "tf2_neiss_nlp" folder should be specified as the source of the package.
-11. Change to the folder "tei_entity_enricher" and install the *tei-entity-enricher* package: `python -m setup develop`. After this, check the list of installed packages to confirm that *tei-entity-enricher* is installed correctly. The local "tei_entity_enricher" folder should be specified as the source of the package.
+11. Finally, change to the folder "tei_entity_enricher" again and install the *tei-entity-enricher* package itself: `python -m setup develop`. After this, check the list of installed packages to confirm that *tei-entity-enricher* is installed correctly. The local "tei_entity_enricher" folder should be specified as the source of the package.
 
 At this Point it is possible to start NTEE by changing to the project folder and typing: `ntee-start`. Four warning messages concerning CUDA and missing GPU support can be ignored in the starting process. Finally the user interface is accessible from a browser, which should open automatically.
 
